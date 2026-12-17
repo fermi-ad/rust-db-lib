@@ -1,5 +1,12 @@
 # Changelog
 
+## v9.1.1
+
+### Changed
+
+- Updated all dependencies to their latest Rust 1.99.1 compatible version. (17 Dec 2026) Manifest version requirements are unchanged; only `Cargo.lock` was refreshed. Notable updates include `rustls` 0.23.49, `aws-lc-rs` 1.20.0 (`aws-lc-sys` 0.48.0), `tokio` 1.54.2, and `chrono` 0.4.46.
+- Updated the dev container image to Rust 1.99.1.
+
 ## v9.1.0
 
 ### Testing utilities
