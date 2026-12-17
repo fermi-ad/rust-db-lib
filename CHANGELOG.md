@@ -1,5 +1,11 @@
 # Changelog
 
+## v9.1.1
+
+### Changed
+
+Updated all dependencies to their latest Rust 1.99.1 compatible version. (17 Dec 2026)
+
 ## v9.1.0
 
 ### Testing utilities
